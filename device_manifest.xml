@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="sm6225" fetch="https://github.com/SM6225-Android-Playground" />
-  <remote name="kamiinarappCI" fetch="https://github.com/kamiinarappCI" />
+  <remote name="kamiinarapp" fetch="https://github.com/kamiinarappCI" />
   <remote name="lineage" fetch="https://github.com/LineageOS" />
 
-  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="kamiinarappCI" revision="ayaka-17" />
+  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="kamiinarapp" revision="17" />
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="sm6225" revision="16" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="sm6225" revision="16" />
   <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="lineage" revision="lineage-23.2" />
