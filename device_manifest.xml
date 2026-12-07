@@ -1,25 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="sm6225" fetch="https://github.com/SM6225-Android-Playground" />
-  <remote name="kamiinarapp" fetch="https://github.com/kamiinarappCI" />
-  <remote name="lineage" fetch="https://github.com/LineageOS" />
-
-  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="kamiinarapp" revision="17" />
-  <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="sm6225" revision="16" />
-  <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="sm6225" revision="16" />
-  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="lineage" revision="lineage-23.2" />
-  <project name="android_hardware_dolby" path="hardware/dolby" remote="sm6225" revision="lunaris" />
-  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="sm6225" revision="17" />
-
-  <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="sm6225" revision="16">
-    <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6225/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm6225/Android.mk" />
-    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm6225/audio/Android.mk" />
-  </project>
-
-  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="sm6225" revision="17" />
-  <project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="sm6225" revision="17" />
 
   <project path="hardware/qcom-caf/sm6225/audio/agm" name="android_hardware_qcom-caf_sm6225_audio_agm" remote="sm6225" revision="16.2" />
   <project path="hardware/qcom-caf/sm6225/audio/pal" name="android_hardware_qcom-caf_sm6225_audio_pal" remote="sm6225" revision="16.2" />
